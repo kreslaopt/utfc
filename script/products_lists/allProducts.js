@@ -870,6 +870,26 @@ const knownProductsAllFiles = [
     "is_archive": false
   },
   {
+    "name": "Лайт",
+    "category": "chair_visitors",
+    "is_archive": false
+  },
+  {
+    "name": "Лайт со столиком",
+    "category": "chair_visitors",
+    "is_archive": false
+  },
+  {
+    "name": "Лайт Cp",
+    "category": "chair_visitors",
+    "is_archive": false
+  },
+  {
+    "name": "Лайт Cp со столиком",
+    "category": "chair_visitors",
+    "is_archive": false
+  },
+  {
     "name": "Латина bl",
     "category": "chair_visitors",
     "is_archive": false
